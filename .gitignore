@@ -7,12 +7,18 @@
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
+/.idea/markdown.xml
 .DS_Store
 /build
+/app/build/
 /captures
 .externalNativeBuild
 .cxx
 local.properties
+
+# Python virtualenv (model_code tooling — not needed by the app)
+/.venv/
+.venv/
 
 # Training checkpoints (large .pt files, >100MB — not needed by the app)
 /PS/checkpoints/
@@ -20,3 +26,5 @@ local.properties
 # Claude Code agent-local config
 /.claude/
 .claude/
+CLAUDE.md
+

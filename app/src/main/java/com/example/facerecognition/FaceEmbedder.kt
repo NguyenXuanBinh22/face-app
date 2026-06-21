@@ -3,7 +3,6 @@ package com.example.facerecognition
 import ai.onnxruntime.OnnxTensor
 import ai.onnxruntime.OrtEnvironment
 import ai.onnxruntime.OrtSession
-import ai.onnxruntime.providers.NNAPIFlags
 import android.content.Context
 import android.graphics.Bitmap
 import android.util.Log
@@ -11,7 +10,6 @@ import java.io.File
 import java.io.FileOutputStream
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
-import java.util.EnumSet
 import kotlin.math.sqrt
 
 /**
@@ -39,17 +37,8 @@ class FaceEmbedder(context: Context) : FaceEngine {
     }
 
     private fun buildSession(modelPath: String): Pair<OrtSession, String> {
-        // Thử NNAPI (NPU/accelerator), fallback CPU nếu lỗi.
-        runCatching {
-            val opts = OrtSession.SessionOptions().apply {
-                addNnapi(EnumSet.of(NNAPIFlags.CPU_DISABLED))
-                setIntraOpNumThreads(4)
-            }
-            val s = env.createSession(modelPath, opts)
-            Log.i(TAG, "Session: NNAPI")
-            return s to "NNAPI"
-        }.onFailure { Log.w(TAG, "NNAPI thất bại, dùng CPU: ${it.message}") }
-
+        // Ép CPU: A51 không có NPU, và NNAPI có thể lỗi/chạy một phần với QDQ INT16 (W8A16).
+        // ONNX Runtime CPU EP chạy thẳng QDQ — không cần gỡ QDQ.
         val opts = OrtSession.SessionOptions().apply { setIntraOpNumThreads(4) }
         Log.i(TAG, "Session: CPU")
         return env.createSession(modelPath, opts) to "CPU"

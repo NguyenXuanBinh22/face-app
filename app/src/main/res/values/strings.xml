@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nhận diện khuôn mặt</string>
+
+    <string name="btn_enroll">Đăng ký</string>
+    <string name="btn_recognize">Nhận diện</string>
+    <string name="btn_list">Danh sách</string>
+
+    <string name="result_hint">Canh mặt vào khung oval rồi bấm nút</string>
+    <string name="result_match">%1$s · %2$.2f</string>
+    <string name="result_unknown">Không rõ (%1$.2f)</string>
+    <string name="result_empty">Chưa có ai được đăng ký</string>
+
+    <string name="enroll_dialog_title">Đăng ký khuôn mặt</string>
+    <string name="enroll_hint_name">Nhập tên</string>
+    <string name="enroll_empty_name">Tên không được để trống</string>
+    <string name="enroll_ok">Đã lưu khuôn mặt cho \"%1$s\"</string>
+
+    <string name="list_dialog_title">Người đã đăng ký</string>
+    <string name="list_item">%1$s (%2$d ảnh)</string>
+    <string name="list_empty">Chưa có ai được đăng ký</string>
+    <string name="delete_confirm_title">Xoá \"%1$s\"?</string>
+    <string name="delete_confirm_msg">Xoá toàn bộ ảnh đã đăng ký của người này.</string>
+    <string name="deleted">Đã xoá \"%1$s\"</string>
+
+    <string name="model_loading">Đang tải model…</string>
+    <string name="model_ready">Model đã sẵn sàng</string>
+    <string name="model_ready_fmt">Sẵn sàng · %1$s</string>
+    <string name="model_not_ready">Model chưa sẵn sàng</string>
+    <string name="model_load_failed">Tải model thất bại: %1$s</string>
+    <string name="capture_error">Chụp ảnh lỗi: %1$s</string>
+
+    <string name="perm_needed">Cần quyền camera để nhận diện</string>
+
+    <string name="common_ok">OK</string>
+    <string name="common_cancel">Huỷ</string>
+    <string name="common_delete">Xoá</string>
+</resources>

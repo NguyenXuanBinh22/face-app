@@ -1,0 +1,41 @@
+WARNING:tensorflow:From E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+Traceback (most recent call last):
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\Scripts\onnx2tf.exe\__main__.py", line 10, in <module>
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\onnx2tf.py", line 2326, in main
+    model = convert(
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\onnx2tf.py", line 902, in convert
+    test_data: np.ndarray = download_test_image_data()
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\utils\common_functions.py", line 4175, in download_test_image_data
+    test_image_data: np.ndarray = np.load(f)
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\numpy\lib\npyio.py", line 462, in load
+    raise ValueError("Cannot load file containing pickled data "
+ValueError: Cannot load file containing pickled data when allow_pickle=False
+
+[07mModel optimizing started[0m ============================================================
+Traceback (most recent call last):
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\onnx2tf.py", line 613, in convert
+    result = subprocess.check_output(
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\subprocess.py", line 503, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\subprocess.py", line 971, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\subprocess.py", line 1456, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+[33mWARNING:[0m Failed to optimize the onnx file.
+
+[07mAutomatic generation of each OP name started[0m ========================================
+[32mAutomatic generation of each OP name complete![0m
+
+[07mModel loaded[0m ========================================================================
+
+[07mModel conversion started[0m ============================================================
+[32mINFO:[0m [32minput_op_name[0m: input [32mshape[0m: [1, 3, 112, 112] [32mdtype[0m: float32

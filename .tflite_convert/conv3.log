@@ -1,0 +1,21 @@
+WARNING:tensorflow:From E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+Traceback (most recent call last):
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\Scripts\onnx2tf.exe\__main__.py", line 4, in <module>
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\__init__.py", line 1, in <module>
+    from onnx2tf.onnx2tf import convert, main
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\onnx2tf.py", line 35, in <module>
+    import onnx
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx\__init__.py", line 131, in <module>
+    from onnx import (
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx\compose.py", line 8, in <module>
+    from onnx import (
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx\helper.py", line 21, in <module>
+    from onnx import _mapping, defs, subbyte
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx\_mapping.py", line 104, in <module>
+    np.dtype(ml_dtypes.float4_e2m1fn),
+AttributeError: module 'ml_dtypes' has no attribute 'float4_e2m1fn'. Did you mean: 'float8_e4m3fn'?

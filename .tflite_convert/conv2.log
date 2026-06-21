@@ -1,0 +1,18 @@
+WARNING:tensorflow:From E:\Github\PhotometricAndroidApp\.tflite_convert\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\venv\Scripts\onnx2tf.exe\__main__.py", line 10, in <module>
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\venv\Lib\site-packages\onnx2tf\onnx2tf.py", line 3100, in main
+    model = convert(
+            ^^^^^^^^
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\venv\Lib\site-packages\onnx2tf\onnx2tf.py", line 1093, in convert
+    test_data: np.ndarray = download_test_image_data()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\venv\Lib\site-packages\onnx2tf\utils\common_functions.py", line 4284, in download_test_image_data
+    test_image_data: np.ndarray = np.load(f)
+                                  ^^^^^^^^^^
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 489, in load
+    raise ValueError(
+ValueError: This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pickle=` keyword argument or `pickle.load()`.

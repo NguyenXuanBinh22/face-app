@@ -1,0 +1,62 @@
+WARNING:tensorflow:From E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+
+[07mModel optimizing started[0m ============================================================
+Traceback (most recent call last):
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\onnx2tf.py", line 613, in convert
+    result = subprocess.check_output(
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\subprocess.py", line 503, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\subprocess.py", line 971, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Kaito\AppData\Roaming\uv\python\cpython-3.10-windows-x86_64-none\lib\subprocess.py", line 1456, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+[33mWARNING:[0m Failed to optimize the onnx file.
+
+[07mAutomatic generation of each OP name started[0m ========================================
+[32mAutomatic generation of each OP name complete![0m
+
+[07mModel loaded[0m ========================================================================
+
+[07mModel conversion started[0m ============================================================
+[32mINFO:[0m [32minput_op_name[0m: input [32mshape[0m: [1, 3, 112, 112] [32mdtype[0m: float32
+
+[32mINFO:[0m [32m2 / 145[0m
+[32mINFO:[0m [35monnx_op_type[0m: Conv[35m onnx_op_name[0m: node_Conv_703
+[32mINFO:[0m [36m input_name.1[0m: input [36mshape[0m: [1, 3, 112, 112] [36mdtype[0m: float32
+[32mINFO:[0m [36m input_name.2[0m: backbone.backbone.conv_stem.weight_qdq_folded [36mshape[0m: [16, 3, 3, 3] [36mdtype[0m: float32
+[32mINFO:[0m [36m input_name.3[0m: backbone.backbone.conv_stem.weight_bias_qdq_folded [36mshape[0m: [16] [36mdtype[0m: float32
+[32mINFO:[0m [36m output_name.1[0m: getitem [36mshape[0m: [1, 16, 56, 56] [36mdtype[0m: float32
+[31mERROR:[0m The trace log is below.
+Traceback (most recent call last):
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\ops\Conv.py", line 65, in make_node
+    if graph_node.i(1).op != 'DequantizeLinear' \
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx_graphsurgeon\ir\node.py", line 93, in i
+    return self.inputs[tensor_idx].inputs[producer_idx]
+IndexError: list index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\utils\common_functions.py", line 310, in print_wrapper_func
+    result = func(*args, **kwargs)
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\utils\common_functions.py", line 383, in inverted_operation_enable_disable_wrapper_func
+    result = func(*args, **kwargs)
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\ops\Conv.py", line 73, in make_node
+    input_weights = get_weights_constant_or_variable(
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\utils\common_functions.py", line 435, in auto_cast_wrapper_func
+    const_or_var = func(*args, **kwargs)
+  File "E:\Github\PhotometricAndroidApp\.tflite_convert\v310\lib\site-packages\onnx2tf\utils\common_functions.py", line 531, in get_weights_constant_or_variable
+    values = values.transpose(convertion_table)
+ValueError: axes don't match array
+
+[31mERROR:[0m input_onnx_file_path: .tflite_convert/model_fp32.onnx
+[31mERROR:[0m onnx_op_name: node_Conv_703
+[31mERROR:[0m Read this and deal with it. https://github.com/PINTO0309/onnx2tf#parameter-replacement
+[31mERROR:[0m Alternatively, if the input OP has a dynamic dimension, use the -b or -ois option to rewrite it to a static shape and try again.
+[31mERROR:[0m If the input OP of ONNX before conversion is NHWC or an irregular channel arrangement other than NCHW, use the -kt or -kat option.
+[31mERROR:[0m Also, for models that include NonMaxSuppression in the post-processing, try the -onwdt option.
